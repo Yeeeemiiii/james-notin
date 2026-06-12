@@ -7,7 +7,7 @@ const About = () => {
       {/* Left Column (Statement & Publications) */}
       <div className="left-column">
         <div className="artist-statement">
-          <h2>Statement</h2>
+          {/* <h2>Statement</h2> */}
           <p>{aboutData.statement}</p>
         </div>
         
@@ -25,7 +25,7 @@ const About = () => {
         />
         
         <div className="bio-section">
-          <h2>Biography</h2>
+          {/* <h2>Biography</h2> */}
           <p>{aboutData.bio}</p>
         </div>
         

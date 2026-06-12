@@ -23,6 +23,7 @@ a {
    1. GLOBAL HEADER & LOGO
    ========================================= */
 .global-header {
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -41,6 +42,43 @@ a {
 
 .site-logo:hover {
   transform: scale(1.05);
+}
+
+.back-button {
+  position: absolute;
+  left: 4rem;
+  /* Aligns perfectly with your page padding */
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #1a1a1a;
+  transition: opacity 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 0.5;
+}
+
+/* Makes the arrow bigger and bolder */
+.blink-arrow {
+  font-size: 3rem; /* Increases the size of just the arrow */
+  font-weight: 900;  /* Makes it ultra-bold */
+  margin-right: 0.3rem; /* Adds a tiny bit of breathing room before the word "Back" */
+  display: inline-block;
+  
+  /* This controls the blinking speed. Change '1.5s' to make it faster or slower */
+  animation: pulse-blink 1.5s infinite; 
+}
+
+/* The actual animation instructions */
+@keyframes pulse-blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.2; } /* Fades out to 20% visibility rather than completely disappearing */
+  100% { opacity: 1; }
 }
 
 /* =========================================
@@ -122,6 +160,16 @@ a {
   border: 1px solid #1a1a1a;
   /* Matching sketch */
   padding: 2rem;
+}
+
+.artist-statement p {
+  text-align: justify;
+  hyphens: auto; 
+}
+
+.artist-statement p, .bio-section p {
+  text-align: justify;
+  hyphens: none; 
 }
 
 .document-links {
@@ -271,6 +319,10 @@ a {
     height: 70px;
   }
 
+  .back-button {
+    left: 2rem;
+  }
+
   .about-container {
     grid-template-columns: 1fr;
   }
@@ -299,6 +351,12 @@ a {
 
   .site-logo {
     height: 60px;
+  }
+
+  .back-button {
+    left: 1.5rem;
+    top: 1.5rem;
+    font-size: 0.85rem;
   }
 
   .nav-top,

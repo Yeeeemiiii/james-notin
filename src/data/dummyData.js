@@ -23,8 +23,8 @@ export const projectsData = {
 
 export const aboutData = {
   profileImage: "/bio.webp",
-  bio: "James Notin is a conceptual artist whose work explores the intricate relationships between human society, parasitic lifeforms, and the dogmas that shape our existence...",
-  statement: "My practice is built on a box foundation of dogmas and memes. I investigate the spirals of time and the architecture of our desires...",
+  bio: "James Notin is a Yoruba interdisciplinary artist working from the Netherlands whose work investigates individual positioning and negotiations concerning social space and structure. Their work stems from selective observation and public opinions to create a liberal space for analysing social structure and politics. Assuming the human species is an organism plagued with future anxieties, Notin works engages in a present and in-the-moment perspective. Taking on the role of an outsider, their work aims to offer an interactive space that centres on individual experiences in sociopolitical discourse. James works with various media, including performance, creative writing, interactive literature, installation and photography.",
+  statement: "James' work has been shown in Nigeria, the Netherlands, Germany, Portugal, Hungary, and participates in several residencies and fellowships globally.",
   publications: [
     { id: 1, title: "The Pyramid of Preferences (2025)" },
     { id: 2, title: "Symbiosis in the Modern Age (2024)" }
